@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  h1 {
+    text-align: center;
+    color: #333;
+  }
+  
+  .kalender-kontroller {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .kalender-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+  }
+  
+  .dag {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  .dag h3 {
+    margin-bottom: 5px;
+  }
+  
+  .tidsboks {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 6px;
+    margin: 4px 0;
+    cursor: pointer;
+    background-color: #eef3f5;
+    font-size: 13px;
+    white-space: pre-line;
+  }
+  
+  .tidsboks:hover {
+    background-color: #d6e9ff;
+  }
+  
+  .tidsboks.booket {
+    background-color: #9ad89a;
+    color: #1a431a;
+    cursor: pointer;
+  }
+  
+  /* Popup-vindu */
+  .popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .skjult {
+    display: none;
+  }
+  
+  .popup-innhold {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+  }
+  
+  .popup-knapper {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+  
+  button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 12px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #45a049;
+  }
+  
+  button.slett {
+    background-color: #d9534f;
+  }
+  
+  button.slett:hover {
+    background-color: #c9302c;
+  }
+  
+  
+  
+  

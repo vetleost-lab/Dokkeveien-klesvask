@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dokkeveiens ultramoderne bookingsystem for klesvask</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Dokkeveiens ultramoderne bookingsystem for klesvask</h1>
+
+  <div class="kalender-kontroller">
+    <button id="forrigeUke">← Forrige uke</button>
+    <h2 id="ukeTittel"></h2>
+    <button id="nesteUke">Neste uke →</button>
+  </div>
+
+  <div id="kalender" class="kalender-grid"></div>
+
+  <!-- Popup for booking -->
+  <div id="popup" class="popup skjult">
+    <div class="popup-innhold">
+      <h3 id="popupTittel">Book tid</h3>
+      <p id="popupTid"></p>
+      <input type="text" id="navnInput" placeholder="Skriv navnet ditt">
+      <div class="popup-knapper">
+        <button id="lagreBtn">Lagre</button>
+        <button id="slettBtn" class="slett skjult">Slett booking</button>
+        <button id="avbrytBtn">Avbryt</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
